@@ -1,0 +1,6 @@
+@Mod8_HostAddress = http://localhost:5131
+
+GET {{Mod8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

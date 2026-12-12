@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Mod8.csproj" />
+  <Project Path="Mod8.Tests\Mod8.Tests.csproj" />
+</Solution>
